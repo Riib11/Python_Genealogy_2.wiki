@@ -4,9 +4,7 @@ Python_Genealogy is an environment for creating and analyzing genealogies that a
 
 This repository supports graphical representations of the genealogies (in network format) that can be created using Graphviz (.dot) and Gephi (.csv). In general, color represents the traits of the members, but in the multi-trait chromosome genealogies, I am still working on a good form of visual representation of traits.
 
-# Examples
-
-## Using Graphviz
+# Examples Using Graphviz
 
 Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but the resulting graphics are well formatted out and easy to spot trends in. There are three affecting factors in the next three examples – Age, Preferential  Attachment, and Trait – together that calculate the value of each potential parent, when parents are chosen. Each member has 2 parents for these trials.
 
