@@ -13,7 +13,7 @@ Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but th
 Age Factor: 0
 Preferencial Attachement Factor: 0
 Trait Factor: 1
-![](https://puu.sh/wbbbD/d01e31a59a.png)
+![](https://github.com/Riib11/Assets/raw/master/a0p0t1.png)
 
 Age Factor: 3
 Preferencial Attachement Factor: 2
