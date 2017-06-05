@@ -18,7 +18,7 @@ Trait Factor: 1
 Age Factor: 3
 Preferencial Attachement Factor: 2
 Trait Factor: 1
-![](https://puu.sh/wbbvM/68af3b0e8f.png)
+![](https://github.com/Riib11/Assets/raw/master/a3p2t1.png)
 
 Age Factor: 2
 Preferencial Attachement Factor: 3
