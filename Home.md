@@ -2,6 +2,25 @@
 
 Python_Genealogy is an environment for creating and analyzing genealogies that are similar to a biological systems. Enacts selection using fitnesses based on age, amount of children, and various interactions of traits.
 
-This repository supports graphical representations of the genealogies (in network format) that can be created using GraphViz (.dot) and Gephi (.csv). In general, color represents the traits of the members, but in the multi-trait chromosome genealogies, I am still working on a good form of visual representation of traits. Below are a few examples using GraphViz.
+This repository supports graphical representations of the genealogies (in network format) that can be created using Graphviz (.dot) and Gephi (.csv). In general, color represents the traits of the members, but in the multi-trait chromosome genealogies, I am still working on a good form of visual representation of traits.
 
+# Examples
+
+## Using Graphviz
+
+Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but the resulting graphics are well formatted out and easy to spot trends in. There are three affecting factors in the next three examples – Age, Preferential  Attachment, and Trait – together that calculate the value of each potential parent, when parents are chosen. Each member has 2 parents for these trials.
+
+Age Factor: 0
+Preferencial Attachement Factor: 0
+Trait Factor: 1
 ![](https://puu.sh/wbbbD/d01e31a59a.png)
+
+Age Factor: 3
+Preferencial Attachement Factor: 2
+Trait Factor: 1
+![](https://puu.sh/wbbvM/68af3b0e8f.png)
+
+Age Factor: 2
+Preferencial Attachement Factor: 3
+Trait Factor: 1
+![](https://puu.sh/wbbwj/260d285f4f.png)
