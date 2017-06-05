@@ -1,4 +1,4 @@
-# Introduction
+# introduction
 
 Python_Genealogy is an environment for creating and analyzing genealogies that are similar to a biological systems. Enacts selection using fitnesses based on age, amount of children, and various interactions of traits.
 
