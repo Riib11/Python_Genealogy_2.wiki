@@ -5,7 +5,10 @@ The method that my genealogy is constructed with was inspired from a mix of pate
 ## important object
 * **Genealogy:** This object stores the members and is passed all the parameters needed for customizing the genealogy. The Genealogy also runs the creation process and contains all methods for getting/adding/setting information among/to the members.
 * **Member:** Each member stores a few important values:
-    * hello
+    * _children_
+    * _trait value(s)_
+    * most recent _fitness_
+* ****
 
 ## steps
 1. Create Gen0 with a given number of blank members.
