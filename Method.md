@@ -17,8 +17,15 @@ The method that my genealogy is constructed with was inspired from a mix of pate
     * **trait factor** (double) // importance of trait in choosing parents
     * **trait weights** or **trait ratio** (double[] or double) // relative fitnesses of traits
     * **balanced** or **initial counts** (int[]) // designates how to distribute traits in Gen0
+    * **fitness equation** (function (age, children ,traits))
+
+The default fitness equation used is:
+`fitness(member) = member.age^member.age_factor + member.children^member.preferential_attachment_factor + traitFitness(member.trait)^member.trait_factor`
+
 * ****
 
 ## steps
-1. **Create Gen0** with a given number of blank members. Blank members have all of their _trait values_ null, their _fitness_=0, and their _children_ an empty array.
-2. __**Fill Gen0**__'s traits according to the **initial counts**/**balanced** distribution of traits. 
+1. Create Gen0 with a number of blank members determined by the **generation sizes function**. Blank members have all of their _trait values_ null, their _fitness_=0, and their _children_ an empty array.
+2. Fill Gen0's traits according to the **initial counts**/**balanced** distribution of traits.
+3. Update the fitnesses for each member in Gen0 according to the **fitness equation**.
+3. Create Gen1 with a numbe of blank members determine by the **generation sizes function** (the same settings for blank members as in step 1). 
