@@ -4,47 +4,27 @@ The [Gephi](https://gephi.org/) program allows more versatility in the style of 
 
 In the following sections, the same graphs will be displayed, and each section will use a different formatting style. The graphs will vary with respect to Age Factor, Preferential Attachment Factor, Trait Factor,  Parent Number, and Trait Ratio (RED/BLUE). To find out more about these variables, visit [Method](https://github.com/Riib11/Python_Genealogy_2/wiki/Method). The three styles used are Fruchterman Reingold, Force Atlas, and a Network Splitter 3D display of Force Atlas 2.
 
-The settings for the graphs (in order) are
-
-1.
-| a | p | t | parents | trait ratio | generations | members per generation |
+The settings for examples A-G are:
+| ID | a | p | t | parents | trait ratio | generations | members per generation |
 | --- | --- | --- | --- | --- | --- | --- | 
-| 1 | 1 | 1 | 1 | 1.2 | 50 | 50 |
+| A | 1 | 1 | 1 | 1 | 1.2 | 50 | 50 |
+| B | 2 | 1 | 2 | 2 | 1.5 | 100 | 50 |
+| C | 3 | 1 | 0.2 | 2 | 1.2 | 100 | 50 |
+| D | 3 | 2 | 0.5 | 1.2 | 2 | 100 | 50 |
+| E | 3 | 2 | 0.5 | 3 | 1.2 | 100 | 50 |
+| F | 1 | 1.2 | 1 | 4 | 1.2 | 100 | 50 |
+| G | 1 | 2 | 1 | 8 | 1.2 | 50 | 50 |
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_FR.png)
 
-
-2.
-| a | p | t | parents | trait ratio | generations | members per generation |
-| --- | --- | --- | --- | --- | --- | --- | 
-| 2 | 1 | 2 | 2 | 1.5 | 100 | 50 |
-
-3.
-| a | p | t | parents | trait ratio | generations | members per generation |
-| --- | --- | --- | --- | --- | --- | --- | 
-| 3 | 1 | 0.2 | 2 | 1.2 | 100 | 50 |
-
-4.
-| a | p | t | parents | trait ratio | generations | members per generation |
-| --- | --- | --- | --- | --- | --- | --- | 
-| 3 | 2 | 0.5 | 1.2 | 2 | 100 | 50 |
-
-5.
-| a | p | t | parents | trait ratio | generations | members per generation |
-| --- | --- | --- | --- | --- | --- | --- | 
-| 3 | 2 | 0.5 | 3 | 1.2 | 100 | 50 |
-
-6.
-| a | p | t | parents | trait ratio | generations | members per generation |
-| --- | --- | --- | --- | --- | --- | --- | 
-| 1 | 1.2 | 1 | 4 | 1.2 | 100 | 50 |
-
-7.
-| a | p | t | parents | trait ratio | generations | members per generation |
-| --- | --- | --- | --- | --- | --- | --- | 
-| 1 | 2 | 1 | 8 | 1.2 | 50 | 50 |
+***
 
 ## Fruchterman Reingold
 
+***
+
 ## Force Atlas
+
+***
 
 ## Network Splitter 3D (applied to Force Atlas)
 Generation 0 is at the bottom.
