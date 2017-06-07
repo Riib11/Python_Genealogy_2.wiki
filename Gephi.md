@@ -7,62 +7,40 @@ In the following sections, the same graphs will be displayed, and each section w
 The settings for the graphs (in order) are
 
 1.
-  a = 1,
-  p = 1,
-  t = 1,
-  parents = 1,
-  trait ratio = 1.2
-  generations = 50
-  members per generation = 50
-
-2. | a | p | t | parents | trait ratio | generations | members per generation |
+| a | p | t | parents | trait ratio | generations | members per generation |
 | --- | --- | --- | --- | --- | --- | --- | 
-| 2 | 1 | 2 | 1.5 | 100 | 50 |
+| 1 | 1 | 1 | 1 | 1.2 | 50 | 50 |
+
+
+2.
+| a | p | t | parents | trait ratio | generations | members per generation |
+| --- | --- | --- | --- | --- | --- | --- | 
+| 2 | 1 | 2 | 2 | 1.5 | 100 | 50 |
 
 3.
-  a = 3,
-  p = 1,
-  t = 0.2,
-  parents = 3,
-  trait ratio = 1.2
-  generations = 100
-  members per generation = 50
+| a | p | t | parents | trait ratio | generations | members per generation |
+| --- | --- | --- | --- | --- | --- | --- | 
+| 3 | 1 | 0.2 | 2 | 1.2 | 100 | 50 |
 
 4.
-  a = 3,
-  p = 2,
-  t = 0.5,
-  parents = 3,
-  trait ratio = 1.2
-  generations = 100
-  members per generation = 50
+| a | p | t | parents | trait ratio | generations | members per generation |
+| --- | --- | --- | --- | --- | --- | --- | 
+| 3 | 2 | 0.5 | 1.2 | 2 | 100 | 50 |
 
 5.
-  a = 3,
-  p = 2,
-  t = 0.5,
-  parents = 3,
-  trait ratio = 1.2
-  generations = 100
-  members per generation = 50
+| a | p | t | parents | trait ratio | generations | members per generation |
+| --- | --- | --- | --- | --- | --- | --- | 
+| 3 | 2 | 0.5 | 3 | 1.2 | 100 | 50 |
 
 6.
-  a = 1,
-  p = 1.2,
-  t = 1,
-  parents = 4,
-  trait ratio = 1.2
-  generations = 100
-  members per generation = 50
+| a | p | t | parents | trait ratio | generations | members per generation |
+| --- | --- | --- | --- | --- | --- | --- | 
+| 1 | 1.2 | 1 | 4 | 1.2 | 100 | 50 |
 
 7.
-  a = 1,
-  p = 2,
-  t = 1,
-  parents = 8,
-  trait ratio = 1.2
-  generations = 50
-  members per generation = 50
+| a | p | t | parents | trait ratio | generations | members per generation |
+| --- | --- | --- | --- | --- | --- | --- | 
+| 1 | 2 | 1 | 8 | 1.2 | 50 | 50 |
 
 ## Fruchterman Reingold
 
