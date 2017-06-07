@@ -5,10 +5,10 @@ The method that my genealogy is constructed with was inspired from a mix of pate
 ## important objects
 * **Genealogy:** This singleton object stores the members and is passed all the parameters needed for customizing the genealogy. The Genealogy also runs the creation process and contains all methods for getting/adding/setting information among/to the members.
 * **Member:** Each member stores a few important values:
-    * _children_
-    * _trait value(s)_
-    * _fitness_
+    * _children_ (array of children ID's)
+    * _trait value(s)_ (bool[] or int)
+    * _fitness_ (double)
 * ****
 
 ## steps
-1. Create Gen0 with a given number of blank members.
+1. Create Gen0 with a given number of blank members. Blank members have all of their trait values set to null, their fitness=0, and their children is an empty array
