@@ -20,5 +20,5 @@ The method that my genealogy is constructed with was inspired from a mix of pate
 * ****
 
 ## steps
-1. **Create Gen0** with a given number of blank members. Blank members have all of their trait values set to null, their fitness=0, and their children is an empty array.
-2. **Fill Gen0**'s traits according to the **initial counts**/**balanced** distribution of traits. 
+1. **Create Gen0** with a given number of blank members. Blank members have all of their _trait values_ null, their _fitness_=0, and their _children_ an empty array.
+2. __**Fill Gen0**__'s traits according to the **initial counts**/**balanced** distribution of traits. 
