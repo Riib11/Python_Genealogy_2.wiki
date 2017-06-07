@@ -50,6 +50,24 @@ The settings for the graphs (in order) are
   generations = 100
   members per generation = 50
 
+6.
+  a = 1,
+  p = 1.2,
+  t = 1,
+  parents = 4,
+  trait ratio = 1.2
+  generations = 100
+  members per generation = 50
+
+7.
+  a = 1,
+  p = 2,
+  t = 1,
+  parents = 8,
+  trait ratio = 1.2
+  generations = 50
+  members per generation = 50
+
 ## Fruchterman Reingold
 
 ## Force Atlas
