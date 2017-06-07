@@ -8,7 +8,14 @@ The method that my genealogy is constructed with was inspired from a mix of pate
     * _children_ (array of children ID's)
     * _trait value(s)_ (bool[] or int)
     * _fitness_ (double)
+* **Parameters:** There are several important parameters taken into account in making a genealogy:
+    * _generations_ (int)
+    * _parents_ (int)
+    * _generation sizes function_ (function(generation_index))
+    * age factor (double) // abbreviated **a**
+    * preferential attachment  factor (double)
 * ****
 
 ## steps
-1. Create Gen0 with a given number of blank members. Blank members have all of their trait values set to null, their fitness=0, and their children is an empty array
+1. **Create Gen0** with a given number of blank members. Blank members have all of their trait values set to null, their fitness=0, and their children is an empty array.
+2. **Fill Gen0** according to a given distribution of traits for Gen0. 
