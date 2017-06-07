@@ -7,7 +7,7 @@ The method that my genealogy is constructed with was inspired from a mix of pate
 * **Member:** Each member stores a few important values:
     * _children_
     * _trait value(s)_
-    * most recent _fitness_
+    * _fitness_
 * ****
 
 ## steps
