@@ -34,7 +34,27 @@ The settings for examples A-G are:
 
 ## Force Atlas
 
+| ID | Graph |
+| --- | --- |
+| A | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_FA.png) |
+| B | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest2_FA.png) |
+| C | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest3_FA.png) |
+| D | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest4_FA.png) |
+| E | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest5_FA.png) |
+| F | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest6_FA.png) |
+| G | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest7_FA.png) |
+
 ***
 
 ## Network Splitter 3D (applied to Force Atlas)
 Generation 0 is at the bottom.
+
+| ID | Graph |
+| --- | --- |
+| A | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_3D.png) |
+| B | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest2_3D.png) |
+| C | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest3_3D.png) |
+| D | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest4_3D.png) |
+| E | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest5_3D.png) |
+| F | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest6_3D.png) |
+| G | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest7_3D.png) |
