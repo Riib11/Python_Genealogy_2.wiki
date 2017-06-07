@@ -5,6 +5,7 @@ The [Gephi](https://gephi.org/) program allows more versatility in the style of 
 In the following sections, the same graphs will be displayed, and each section will use a different formatting style. The graphs will vary with respect to Age Factor, Preferential Attachment Factor, Trait Factor,  Parent Number, and Trait Ratio (RED/BLUE). To find out more about these variables, visit [Method](https://github.com/Riib11/Python_Genealogy_2/wiki/Method). The three styles used are Fruchterman Reingold, Force Atlas, and a Network Splitter 3D display of Force Atlas 2.
 
 The settings for the graphs (in order) are
+
 1.
   a = 1,
   p = 1,
