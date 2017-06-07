@@ -9,11 +9,13 @@ The method that my genealogy is constructed with was inspired from a mix of pate
     * _trait value(s)_ (bool[] or int)
     * _fitness_ (double)
 * **Parameters:** There are several important parameters taken into account in making a genealogy:
-    * _generations_ (int)
-    * _parents_ (int)
-    * _generation sizes function_ (function(generation_index))
-    * age factor (double) // abbreviated **a**
-    * preferential attachment  factor (double)
+    * **generations** (int)
+    * **parents** (int)
+    * **generation sizes function** (function(generation_index))
+    * **age factor** or **a** (double)
+    * **trait weights** or **trait ratio** (double[] or double)
+    * **preferential attachment factor** or **p** (double)
+    * **balanced** or **initial counts** (int[]) // designates how to distribute traits in Gen0
 * ****
 
 ## steps
