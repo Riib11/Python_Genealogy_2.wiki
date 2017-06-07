@@ -15,12 +15,20 @@ The settings for examples A-G are:
 | E | 3 | 2 | 0.5 | 3 | 1.2 | 100 | 50 |
 | F | 1 | 1.2 | 1 | 4 | 1.2 | 100 | 50 |
 | G | 1 | 2 | 1 | 8 | 1.2 | 50 | 50 |
-| ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_FR.png) |
-| hello |
 
 ***
 
 ## Fruchterman Reingold
+
+| ID | Graph |
+| --- | --- |
+| A | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_FR.png) |
+| B | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest2_FR.png) |
+| C | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest3_FR.png) |
+| D | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest4_FR.png) |
+| E | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest5_FR.png) |
+| F | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest6_FR.png) |
+| G | ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest7_FR.png) |
 
 ***
 
