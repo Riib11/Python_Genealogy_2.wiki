@@ -11,14 +11,14 @@ Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but th
 Age Factor: 0
 Preferencial Attachement Factor: 0
 Trait Factor: 1
-![](https://github.com/Riib11/Assets/raw/master/a0p0t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a0p0t1.png)
 
 Age Factor: 3
 Preferencial Attachement Factor: 2
 Trait Factor: 1
-![](https://github.com/Riib11/Assets/raw/master/a3p2t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a3p2t1.png)
 
 Age Factor: 2
 Preferencial Attachement Factor: 3
 Trait Factor: 1
-![](https://github.com/Riib11/Assets/raw/master/a2p3t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a2p3t1.png)
