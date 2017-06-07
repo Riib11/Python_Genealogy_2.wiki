@@ -15,7 +15,8 @@ The settings for examples A-G are:
 | E | 3 | 2 | 0.5 | 3 | 1.2 | 100 | 50 |
 | F | 1 | 1.2 | 1 | 4 | 1.2 | 100 | 50 |
 | G | 1 | 2 | 1 | 8 | 1.2 | 50 | 50 |
-![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_FR.png)
+| ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_FR.png) |
+| hello |
 
 ***
 
