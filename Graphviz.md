@@ -4,6 +4,8 @@ The following visuals are from a series of trials iterating over the Age and Pre
 
 The program [Graphviz](http://www.graphviz.org/) is an old program, but works great for easily displaying smallish networks (less than 1000 nodes). Check out the website to find out more.
 
+***
+
 A:0, P:0, T:1
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a0p0t1.png)
 
