@@ -5,25 +5,25 @@ The following visuals are from a series of trials iterating over the Age and Pre
 The program [Graphviz](http://www.graphviz.org/) is an old program, but works great for easily displaying smallish networks (less than 1000 nodes). Check out the website to find out more.
 
 A:0, P:0, T:1
-![](https://github.com/Riib11/Assets/raw/master/a0p0t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a0p0t1.png)
 
 A:0, P:1, T:1
-![](https://github.com/Riib11/Assets/raw/master/a0p1t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a0p1t1.png)
 
 A:0, P:2, T:1
-![](https://github.com/Riib11/Assets/raw/master/a0p2t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a0p2t1.png)
 
 A:1, P:0, T:1
-![](https://github.com/Riib11/Assets/raw/master/a1p0t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a1p0t1.png)
 
 A:2, P:3, T:1
-![](https://github.com/Riib11/Assets/raw/master/a2p3t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a2p3t1.png)
 
 A:3, P:2, T:1
-![](https://github.com/Riib11/Assets/raw/master/a3p2t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a3p2t1.png)
 
 A:4, P:2, T:1
-![](https://github.com/Riib11/Assets/raw/master/a4p2t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a4p2t1.png)
 
 A:4, P:4, T:1
-![](https://github.com/Riib11/Assets/raw/master/a4p4t1.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a4p4t1.png)
