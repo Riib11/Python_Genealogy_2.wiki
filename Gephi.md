@@ -15,13 +15,9 @@ The settings for the graphs (in order) are
   members per generation = 50
 
 2.
-  a = 2,
-  p = 2,
-  t = 1,
-  parents = 2,
-  trait ratio = 1.5
-  generations = 100
-  members per generation = 50
+| a | p | t | parents | trait ratio | generations | members per generation |
+| --- | --- | --- | --- | --- | --- | --- | 
+| 2 | 1 | 2 | 1.5 | 100 | 50 |
 
 3.
   a = 3,
