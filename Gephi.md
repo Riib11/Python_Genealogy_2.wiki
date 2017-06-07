@@ -7,7 +7,7 @@ In the following sections, the same graphs will be displayed, and each section w
 The settings for examples A-G are:
 
 | ID | a | p | t | parents | trait ratio | generations | members per generation |
-| --- | --- | --- | --- | --- | --- | --- | 
+| --- | --- | --- | --- | --- | --- | --- | --- | 
 | A | 1 | 1 | 1 | 1 | 1.2 | 50 | 50 |
 | B | 2 | 1 | 2 | 2 | 1.5 | 100 | 50 |
 | C | 3 | 1 | 0.2 | 2 | 1.2 | 100 | 50 |
