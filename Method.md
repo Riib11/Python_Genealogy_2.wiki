@@ -13,8 +13,9 @@ The method that my genealogy is constructed with was inspired from a mix of pate
     * **parents** (int)
     * **generation sizes function** (function(generation_index))
     * **age factor** or **a** (double)
-    * **trait weights** or **trait ratio** (double[] or double)
     * **preferential attachment factor** or **p** (double)
+    * **trait factor** (double) // importance of trait in choosing parents
+    * **trait weights** or **trait ratio** (double[] or double) // relative fitnesses of traits
     * **balanced** or **initial counts** (int[]) // designates how to distribute traits in Gen0
 * ****
 
