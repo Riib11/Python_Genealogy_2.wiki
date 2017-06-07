@@ -2,4 +2,39 @@
 
 The [Gephi](https://gephi.org/) program allows more versatility in the style of network layout (in comparison to Graphviz), but the graphs in turn are forced to be much different from the typical genealogical format. I experimented with a few different ways of displaying graphs, and have not yet determined which is more visually-enlightening.
 
-In the following images, the same three graphs will be displayed, and each section will use a different formatting style. The graphs will vary with respect to Age Factor, Preferential Attachment Factor, Trait Factor, and Parent Number. To find out more about these variables, visit [Method](https://github.com/Riib11/Python_Genealogy_2/wiki/Method)
+In the following images, the same three graphs will be displayed, and each section will use a different formatting style. The graphs will vary with respect to Age Factor, Preferential Attachment Factor, Trait Factor,  Parent Number, and Trait Ratio (RED/BLUE). To find out more about these variables, visit [Method](https://github.com/Riib11/Python_Genealogy_2/wiki/Method). The three styles used are Fruchterman Reingold, Force Atlas 2, and a Network Splitter 3D display of Force Atlas 2.
+
+The settings for the graphs (in order) are
+**1:**
+  a = 1,
+  p = 1,
+  t = 1,
+  parents = 1,
+  trait ratio = 1.2
+  generations = 50
+  members per generation = 50
+
+**2:**
+  a = 1,
+  p = 1,
+  t = 1,
+  parents = 1,
+  trait ratio = 1.2
+  generations = 50
+  members per generation = 50
+
+**3:**
+  a = 1,
+  p = 1,
+  t = 1,
+  parents = 1,
+  trait ratio = 1.2
+  generations = 50
+  members per generation = 50
+
+## Fruchterman Reingold
+
+## Force Atlas 2
+
+## Network Splitter 3D (applied to Force Atlas 2)
+Generation 0 is at the bottom.
