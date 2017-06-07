@@ -46,7 +46,7 @@ The settings for examples A-G are:
 
 ***
 
-## Network Splitter 3D (applied to Force Atlas)
+## Network Splitter 3D (applied to Force Atlas and viewed directly from the side (parallel to Gen0 plane))
 Generation 0 is at the bottom.
 
 | ID | Graph |
