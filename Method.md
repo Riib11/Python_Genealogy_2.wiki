@@ -6,7 +6,7 @@ The method that my genealogy is constructed with was inspired from a mix of pate
 * **Genealogy:** This singleton object stores the members and is passed all the parameters needed for customizing the genealogy. The Genealogy also runs the creation process and contains all methods for getting/adding/setting information among/to the members.
 * **Member:** Each member stores a few important values:
     * _children_ (array of children ID's)
-    * _trait value(s)_ (bool[] or int)
+    * _trait value_ (int or bool[]) // for single-trait and multi-trait chromosomes respectively
     * _fitness_ (double)
 * **Parameters:** There are several important parameters taken into account in making a genealogy:
     * **generations** (int)
@@ -20,7 +20,13 @@ The method that my genealogy is constructed with was inspired from a mix of pate
     * **fitness equation** (function (age, children ,traits))
 
 The default fitness equation used is:
-`fitness(member) = member.age^member.age_factor + member.children^member.preferential_attachment_factor + traitFitness(member.trait)^member.trait_factor`
+
+`fitness(member) = member.age^member.age_factor + member.children^member.preferential_attachment_factor + traitFitness(member.trait_value)^member.trait_factor`
+
+and the traitFitness(trait_value) varies between the single-trait and multi-trait chromosome models:
+
+    * **single-trait chromosome:** `traitFitness(trait_value) `
+    * **multi-trait chromosome:** `traitFitness()`
 
 * ****
 
