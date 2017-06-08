@@ -1,6 +1,6 @@
 # introduction
 
-Python_Genealogy is an environment for creating and analyzing genealogies that are similar to a biological systems. Enacts selection using fitnesses based on age, amount of children, and various interactions of traits.
+Python_Genealogy is an environment for creating and analyzing genealogies that are similar to both biological systems and patent citation networks. Enacts selection using fitnesses based on age, amount of children, and various interactions of traits.
 
 This repository supports graphical representations of the genealogies (in network format) that can be created using Graphviz (.dot) and Gephi (.csv). In general, color represents the traits of the members, but in the multi-trait chromosome genealogies, I am still working on a good form of visual representation of traits.
 
