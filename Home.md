@@ -4,21 +4,29 @@ Python_Genealogy is an environment for creating and analyzing genealogies that a
 
 This repository supports graphical representations of the genealogies (in network format) that can be created using Graphviz (.dot) and Gephi (.csv). In general, color represents the traits of the members, but in the multi-trait chromosome genealogies, I am still working on a good form of visual representation of traits.
 
-# examples using Graphviz
+# example using Graphviz
 
-Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but the resulting graphics are well formatted out and easy to spot trends in. There are three affecting factors in the next three examples – Age, Preferential  Attachment, and Trait – together that calculate the value of each potential parent, when parents are chosen. Each member has 2 parents for these trials.
+Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but the resulting graphics are well formatted out and easy to spot trends in.
 
 Age Factor: 0
 Preferencial Attachement Factor: 0
 Trait Factor: 1
+Parents: 2
+Generations: 15
+Members per Generation: 15
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a0p0t1.png)
 
-Age Factor: 3
-Preferencial Attachement Factor: 2
-Trait Factor: 1
-![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a3p2t1.png)
+See more detailed examples using Graphviz [here](https://github.com/Riib11/Python_Genealogy_2/wiki/Graphviz).
+
+# example using Gephi
+
+Gephi allows for much more flexibility in formatting style, and can handle many more nodes and edges than Graphviz. The various styles allow for interesting perspectives on the effects of different variables.
 
 Age Factor: 2
-Preferencial Attachement Factor: 3
-Trait Factor: 1
-![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a2p3t1.png)
+Preferential Attachment Faction: 1
+Trait Factor: 2
+Parents: 2
+Trait Ratio: 1.5
+Generations: 100
+Members per Generation: 50
+![](https://raw.githubusercontent.com/Riib11/Assets/master/genealogy_visuals/gephi/DisplayTest2_FR.png)
