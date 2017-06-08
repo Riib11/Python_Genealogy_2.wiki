@@ -21,7 +21,7 @@ The method that my genealogy is constructed with was inspired from a mix of pate
 
 The default fitness equation used is:
 
-`fitness(member) = member.age^member.age_factor + member.children^member.preferential_attachment_factor + traitFitness(member.trait_value)^member.trait_factor`
+`fitness(member) = age^age_factor + children^preferential_attachment_factor + traitFitness(trait_value)^trait_factor`
 
 and the traitFitness(trait_value) varies between the single-trait and multi-trait chromosome models. The single-trait model has preassigned fitnesses of each possible trait value. The multi-trait model has preassigned fitness values for each possible trait (a member has a boolean[] that has true in the indexes that the member has the corresponding trait) and a variable operator _trait_operator_ when calculating the total fitness resulting from a combination of traits. In my models I have used addition and multiplication as operators.
 
