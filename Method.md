@@ -28,7 +28,7 @@ where **age**, **children** and **trait value** correspond to the values in the 
 The `traitFitness(trait_value)` varies between the single-trait and multi-trait chromosome models. The single-trait model has preassigned fitnesses of each possible trait value. The multi-trait model has preassigned fitness values for each possible trait (a member has a boolean[] that has true in the indecies that the member has the corresponding trait) and a variable operator _trait_operator_ when calculating the total fitness resulting from a combination of traits. In my models I have used addition and multiplication as operators.
 
 ## creation steps
-| Stepnamenamename   |  Description |
+| Step  |  Description |
 | ---- | ------------ |
 | 1. Gen0 | Create Gen0 with a number of blank members determined by the **generation sizes function**. Blank members have all of their _trait values_ null, their _fitness_=0, and their _children_ an empty array.
 | 2. Fill Gen0 | Fill Gen0's traits according to the **initial counts**/**balanced** distribution of traits.
