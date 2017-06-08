@@ -8,12 +8,15 @@ This repository supports graphical representations of the genealogies (in networ
 
 Unfortunately, Graphviz can only handle around 1000 nodes and 2000 edges, but the resulting graphics are well formatted out and easy to spot trends in.
 
-Age Factor: 0
-Preferencial Attachement Factor: 0
-Trait Factor: 1
-Parents: 2
-Generations: 15
-Members per Generation: 15
+| Variable | Value |
+| -------- | ----- |
+| Age Factor | 0 |
+| Preferential Attachment Factor | 0 |
+| Trait Factor | 1 |
+| Parents: 2 |
+| Generations | 15 |
+| Members per Generation | 15 |
+
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/graphviz/a0p0t1.png)
 
 See more detailed examples using Graphviz [here](https://github.com/Riib11/Python_Genealogy_2/wiki/Graphviz).
@@ -22,11 +25,14 @@ See more detailed examples using Graphviz [here](https://github.com/Riib11/Pytho
 
 Gephi allows for much more flexibility in formatting style, and can handle many more nodes and edges than Graphviz. The various styles allow for interesting perspectives on the effects of different variables.
 
-Age Factor: 2
-Preferential Attachment Faction: 1
-Trait Factor: 2
-Parents: 2
-Trait Ratio: 1.5
-Generations: 100
-Members per Generation: 50
+| Variable | Value |
+| -------- | ----- |
+| Age Factor | 2 |
+| Preferential Attachment Faction | 1 |
+| Trait Factor | 2  |
+| Parents | 2 |
+| Trait Ratio | 1.5 |
+| Generations | 100 |
+| Members per Generation | 50 |
+
 ![](https://raw.githubusercontent.com/Riib11/Assets/master/genealogy_visuals/gephi/DisplayTest2_FR.png)
