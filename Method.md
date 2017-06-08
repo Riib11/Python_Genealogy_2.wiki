@@ -19,11 +19,13 @@ The method that my genealogy is constructed with was inspired from a mix of pate
     * **balanced** or **initial counts** (int[]) // designates how to distribute traits in Gen0
     * **fitness equation** (function (age, children ,traits))
 
-The default fitness equation used is:
+The fitness equation I used is:
 
 `fitness(member) = age^age_factor + children^preferential_attachment_factor + traitFitness(trait_value)^trait_factor`
 
-and the traitFitness(trait_value) varies between the single-trait and multi-trait chromosome models. The single-trait model has preassigned fitnesses of each possible trait value. The multi-trait model has preassigned fitness values for each possible trait (a member has a boolean[] that has true in the indexes that the member has the corresponding trait) and a variable operator _trait_operator_ when calculating the total fitness resulting from a combination of traits. In my models I have used addition and multiplication as operators.
+where **age**, **children** and **trait value** correspond to the values in the given **member**.
+
+The traitFitness(trait_value) varies between the single-trait and multi-trait chromosome models. The single-trait model has preassigned fitnesses of each possible trait value. The multi-trait model has preassigned fitness values for each possible trait (a member has a boolean[] that has true in the indexes that the member has the corresponding trait) and a variable operator _trait_operator_ when calculating the total fitness resulting from a combination of traits. In my models I have used addition and multiplication as operators.
 
 ## steps
 1. Create Gen0 with a number of blank members determined by the **generation sizes function**. Blank members have all of their _trait values_ null, their _fitness_=0, and their _children_ an empty array.
