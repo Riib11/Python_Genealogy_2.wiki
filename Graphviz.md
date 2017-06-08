@@ -4,7 +4,7 @@ The following visuals are from a series of trials iterating over the Age and Pre
 
 The program [Graphviz](http://www.graphviz.org/) is an old program, but works great for easily displaying smallish networks (less than 1000 nodes). Check out the website to find out more.
 
-The settings for examples A-H are:
+The settings, where a, p, and t are the Age, Preferential Attachment, and Trait factors, for examples A-H are:
 
 | ID | a | p | t |
 |----|---|---|---|
