@@ -1,0 +1,8 @@
+# How does parent number affect evolution?
+
+## Measurements and Methods
+
+There are a few different ways to measure the strength of evolution in a genealogy network. The method that I focus on I call the **d0** measurement (short for _derivative of target trait abundance at generation 0_). The requirements for taking the d0 is that the genealogy have at least two different trait types available for the members to have, one of which will be the _target_ trait. The initial conditions of the genealogy will heavily influence the d0 measurement, and I suggest starting the genealogy with, perhaps, 50% one trait and 50% another (or others), and deciding on a **trait ratio** to use consistently.
+
+To take the d0 of a genealogy, first you need to generate a plot of the percent abundance of the target trait in members among each generation's population. Lets call the target trait RED, and have one other trait available – BLUE (this will be a single-trait chromosome model). For example, in Gen0, RED might have 50% abundance, so the graph will contain point (0,0.5). Next, take an exponential regression of the resulting plot. Finally, the d0 measurement is of the derivative of this exponential regression at x=0. The code that implements this is in genealogy_inspector.py.
+
