@@ -22,10 +22,6 @@ The following graph exhibits the linearly regressed and quadratically regressed 
 
 **Linear:**
 
-![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/parents_test_linear_1-9.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/parents_test_linear_1-15.png)
 
-**Quadratic:**
-
-![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/parents_test_quadratic_1-9.png)
-
-So, it seems that there is a negative correlation between parent number and evolutionary strength, though it is not clear if it is linear, quadratic, or of another degree. I will do a subsequent test that iterates up to around 15 parents to see what the result looks like more precisely. The linear regression has a slope of -0.003375. In other words: the more parents that are needed to make members in a genealogical system, the less quickly natural selection will have the stronger traits take over the population. Of course, this is a very simplistic system, and I think that more interesting results may appear in the next experiment, when this test is done for a MTC genealogy, with different operators on the traits.
+So, it seems that there is a negative linear correlation between parent number and evolutionary strength. The linear regression has a slope of -0.002933. In other words: the more parents that are needed to make members in a genealogical system, the less quickly natural selection will have the stronger traits take over the population. It seems, though, that the effect of parent number isn't _dramatic_, though it is definitely present. I have not delved yet into an exact intuition of the scale of d0 is; perhaps a 0.0029 change in d0 is extremely significant, or maybe it doesn't make that much of a difference. Of course, this is a very simplistic system, and I think that more interesting results may appear in the next experiment, when this test is done for a MTC genealogy, with different operators on the traits.
