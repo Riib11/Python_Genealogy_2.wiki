@@ -22,4 +22,4 @@ The d0 measurement fluctuates highly with the random processes that are involved
 
 The following graph exhibits the linearly regressed relation between parent number and d0, where parent number is in the range 1-9 odds.
 
-![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/gephi/DisplayTest1_FR.png)
+![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/parents_test_1-9.png)
