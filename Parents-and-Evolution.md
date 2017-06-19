@@ -20,9 +20,12 @@ The d0 measurement fluctuates highly with the random processes that are involved
 
 The following graph exhibits the linearly regressed and quadratically regressed relations between parent number and d0, where parent number is in the range 1-9 odds.
 
-Linear:
+**Linear:**
+
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/parents_test_linear_1-9.png)
-Quadratic:
+
+**Quadratic:**
+
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/parents_test_quadratic_1-9.png)
 
 So, it seems that there is a negative correlation between parent number and evolutionary strength. The linear regression has a slope of -0.003375. In other words: the more parents that are needed to make members in a genealogical system, the less quickly natural selection will have the stronger traits take over the population. Of course, this is a very simplistic system, and I think that more interesting results may appear in the next experiment, when this test is done for a MTC genealogy, with different operators on the traits.
