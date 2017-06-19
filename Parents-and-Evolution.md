@@ -10,6 +10,8 @@ To take the d0 of a genealogy, first you need to generate a plot of the percent 
 
 The d0 measurement fluctuates highly with the random processes that are involved in generating a genealogy. In order to take accurate measurements, then, I needed to take the d0 of 1000 genealogies, all created with the same parameters (in this instance, the relevant variable is parent number), and take the mean of those measurements to be the d0 for that type of genealogy. For each test, I created genealogies with the following parameters:
 
+| Parameter | Value |
+| --- | --- |
 | Generations | 5 |
 | Members per Generation | 100 |
 | Age Factor | 0 |
