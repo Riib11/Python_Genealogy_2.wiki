@@ -18,6 +18,7 @@ The method that my genealogy is constructed with was inspired from a mix of pate
     * **trait weights** or **trait ratio** (double[] or double) // relative fitnesses of traits
     * **balanced** or **initial counts** (int[]) // designates how to distribute traits in Gen0
     * **fitness equation** (function (age, children ,traits))
+    * **trait mode** (single trait or multi trait chromosomes (STC or MTC))
 
 The fitness equation I used is:
 
