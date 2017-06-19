@@ -22,4 +22,4 @@ The following graph exhibits the linearly regressed relation between parent numb
 
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/parents_test_1-9.png)
 
-**Analysis**:
+So, it seems that there is a negative correlation between parent number and evolutionary strength. In other words: the more parents that are needed to make members in a genealogical system, the less quickly natural selection will have the stronger traits take over the population. Of course, this is a very simplistic system, and I think that more interesting results may appear in the next experiment, when this test is done for a MTC genealogy, with different operators on the traits.
