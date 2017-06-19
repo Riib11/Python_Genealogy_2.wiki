@@ -18,7 +18,7 @@ The d0 measurement fluctuates highly with the random processes that are involved
 | Trait Factor | 1 |
 | Trait Mode | STC |
 
-The following graph exhibits the linearly regressed and quadratically regressed relations between parent number and d0, where parent number is in the range 1-9 odds.
+The following graph exhibits the linearly regressed and quadratically regressed relations between parent number and d0, where parent number is in the range 1-15 odds.
 
 **Linear:**
 
