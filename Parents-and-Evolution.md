@@ -71,3 +71,9 @@ There is a significant difference here. It seems like the patterns at the low-pa
 
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/evolutionrate_parents_prod_traits3_endrange.png)
 
+## Analysis
+
+- Hypothesis: SUM model and STC model roughly the same
+  - Explanation: summing doesn't allow for much interaction between the trait values. 512 + (<<512) + (<<512) still is approximately 512, so 512 is effectively the only trait.
+- Hypothesis: PROD model allows for trait interaction, making parent number much more important at lower parent values.
+  - Explanation: 
