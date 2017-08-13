@@ -67,7 +67,7 @@ This experiment is also done with a 3-trait MTC model, however this time the fun
 
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/evolutionrate_parents_prod_full_ratios+.png)
 
-There is a significant difference here. It seems like the patterns at the low-parent range and high-parent range are the inverse of the previous two models. At low parent values the drop-off is the fastest, whereas at high parent values the drop-off is roughly flat, with a small slope comparable in magnitude to the scale of the slope of the low-parent range of Experiment 1.
+There is a significant difference here. It seems like the patterns at the low-parent range and high-parent range are the inverse of the previous two models. At low parent values the drop-off is the fastest, whereas at high parent values the drop-off is roughly flat, with a small slope comparable in magnitude to the scale of the slope of the low-parent range of Experiment 1. The plot below is done on a 100-member genealogy, so as to allow zooming up on the high-parent range.
 
 ![](https://github.com/Riib11/Assets/raw/master/genealogy_visuals/experiments/parents_and_evolution/evolutionrate_parents_prod_traits3_endrange.png)
 
